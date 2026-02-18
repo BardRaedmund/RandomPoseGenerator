@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "title": "Руки в карманы",
+    "imageUrl": "images/1.png",
+    "difficulty": "Легко",
+    "category": "Общая"
+  },
+  {
+    "id": 2,
+    "title": "Взгляд через плечо",
+    "imageUrl": "images/2.jpg",
+    "difficulty": "Средне",
+    "category": "Общая"
+  },
+  {
+    "id": 3,
+    "title": "Сидя на стуле",
+    "imageUrl": "images/3.jpg",
+    "difficulty": "Легко",
+    "category": "Общая"
+  },
+  {
+    "id": 4,
+    "title": "Сидя на стуле",
+    "imageUrl": "images/4.png",
+    "difficulty": "Легко",
+    "category": "Общая"
+  },
+  {
+    "id": 5,
+    "title": "Сидя на стуле",
+    "imageUrl": "images/5.png",
+    "difficulty": "Легко",
+    "category": "Общая"
+  },
+  {
+    "id": 6,
+    "title": "Сидя на стуле",
+    "imageUrl": "images/6.jpg",
+    "difficulty": "Легко",
+    "category": "Общая"
+  },
+  {
+    "id": 7,
+    "title": "Сидя на стуле",
+    "imageUrl": "images/7.jpg",
+    "difficulty": "Легко",
+    "category": "Общая"
+  },
+  {
+    "id": 8,
+    "title": "Сидя на стуле",
+    "imageUrl": "images/8.png",
+    "difficulty": "Легко",
+    "category": "Общая"
+  },
+  {
+    "id": 10,
+    "title": "Сидя на стуле",
+    "imageUrl": "images/10.jpg",
+    "difficulty": "Легко",
+    "category": "Общая"
+  },
+  {
+    "id": 11,
+    "title": "Сидя на стуле",
+    "imageUrl": "images/11.jpg",
+    "difficulty": "Легко",
+    "category": "Общая"
+  },
+  {
+    "id": 12,
+    "title": "Сидя на стуле",
+    "imageUrl": "images/12.jpg",
+    "difficulty": "Легко",
+    "category": "Общая"
+  },
+  {
+    "id": 13,
+    "title": "Сидя на стуле",
+    "imageUrl": "images/13.png",
+    "difficulty": "Легко",
+    "category": "Общая"
+  },
+  {
+    "id": 14,
+    "title": "Сидя на стуле",
+    "imageUrl": "images/14.jpg",
+    "difficulty": "Легко",
+    "category": "Общая"
+  },
+  {
+    "id": 15,
+    "title": "Сидя на стуле",
+    "imageUrl": "images/15.jpg",
+    "difficulty": "Легко",
+    "category": "Общая"
+  }
+]

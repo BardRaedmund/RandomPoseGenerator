@@ -1,0 +1,64 @@
+﻿@page "/"
+@using RandomPoseGenerator.Models
+@using RandomPoseGenerator.Services
+@inject PoseService PoseService
+
+<PageTitle>Генератор Поз</PageTitle>
+
+<div class="container text-center mt-5">
+    <h1>📸 Найди свою позу</h1>
+    <p class="lead">Нажми кнопку, чтобы получить идею для фотосессии.</p>
+
+    <button class="btn btn-primary btn-lg my-4" @onclick="GeneratePose">
+        🎲 Случайная поза
+    </button>
+
+    <hr />
+
+    @if (currentPose != null)
+    {
+        <div class="card mx-auto shadow-lg" style="max-width: 400px;">
+            <img src="@currentPose.ImageUrl" class="card-img-top" alt="@currentPose.Title" style="max-height: 500px; object-fit: cover;">
+
+            <div class="card-body">
+                <h3 class="card-title">@currentPose.Title</h3>
+
+                <div class="mt-2">
+                    <span class="badge bg-info text-dark">@currentPose.Category</span>
+                    <span class="badge bg-secondary">Сложность: @currentPose.Difficulty</span>
+                </div>
+            </div>
+        </div>
+    }
+    else if (isLoading)
+    {
+        <p>⏳ Загружаем базу поз...</p>
+    }
+    else
+    {
+        <p class="text-muted">Нажми на кнопку выше, чтобы начать!</p>
+    }
+</div>
+
+@code {
+    // Переменная для хранения текущей позы, которую видит юзер
+    private PoseModel? currentPose;
+
+    // Флажок, чтобы показать "Загрузку"
+    private bool isLoading = false;
+
+    // Этот метод запускается один раз, когда страница открывается
+    protected override async Task OnInitializedAsync()
+    {
+        isLoading = true;
+        // Просим сервис загрузить JSON файл
+        await PoseService.InitializeAsync();
+        isLoading = false;
+    }
+
+    // Этот метод срабатывает при клике на кнопку
+    private void GeneratePose()
+    {
+        currentPose = PoseService.GetRandomPose();
+    }
+}
